@@ -1,5 +1,3 @@
-# FE Toolkit 
-
 * News: http://webdev.reddit.com
 * Learn: https://www.codecademy.com
 * Fonts: https://fonts.google.com | serif for print | sans-serif for digital 
